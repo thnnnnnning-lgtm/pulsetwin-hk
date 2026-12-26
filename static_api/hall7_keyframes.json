@@ -1,0 +1,822 @@
+{
+  "ok": true,
+  "keyframes": [
+    {
+      "id": "hall7_3f_001",
+      "file": "/venues/hall7/keyframes/kf_001.jpg",
+      "timestampSec": 0.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -4.18,
+      "z": 1.74,
+      "yawDeg": -87,
+      "ocr": [
+        "ATNO®",
+        "横E店",
+        "222",
+        "Life",
+        "→",
+        "MT出口"
+      ],
+      "ocrJoined": "ATNO® | 横E店 | 222 | Life | → | MT出口",
+      "brightness": 125.4,
+      "sharpness": 28.6,
+      "qualityOk": true,
+      "landmarks": [
+        "EXIT 出口",
+        "三分類回收桶",
+        "逃生凹口"
+      ]
+    },
+    {
+      "id": "hall7_3f_002",
+      "file": "/venues/hall7/keyframes/kf_002.jpg",
+      "timestampSec": 1.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -4.15,
+      "z": 1.79,
+      "yawDeg": -71,
+      "ocr": [
+        "Life",
+        "COura",
+        "大配金",
+        "膠"
+      ],
+      "ocrJoined": "Life | COura | 大配金 | 膠",
+      "brightness": 127,
+      "sharpness": 28.8,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "3樓標識"
+      ]
+    },
+    {
+      "id": "hall7_3f_003",
+      "file": "/venues/hall7/keyframes/kf_003.jpg",
+      "timestampSec": 3.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -4.11,
+      "z": 1.84,
+      "yawDeg": -55,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 142.6,
+      "sharpness": 20.7,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "3樓標識"
+      ]
+    },
+    {
+      "id": "hall7_3f_004",
+      "file": "/venues/hall7/keyframes/kf_004.jpg",
+      "timestampSec": 4.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -4,
+      "z": 1.91,
+      "yawDeg": -35,
+      "ocr": [
+        "mh"
+      ],
+      "ocrJoined": "mh",
+      "brightness": 133.1,
+      "sharpness": 15.8,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "3樓標識"
+      ]
+    },
+    {
+      "id": "hall7_3f_005",
+      "file": "/venues/hall7/keyframes/kf_005.jpg",
+      "timestampSec": 5.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -3.85,
+      "z": 1.99,
+      "yawDeg": -14,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 126.4,
+      "sharpness": 25,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "LED滾動屏"
+      ]
+    },
+    {
+      "id": "hall7_3f_006",
+      "file": "/venues/hall7/keyframes/kf_006.jpg",
+      "timestampSec": 6.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -3.61,
+      "z": 2.06,
+      "yawDeg": 0,
+      "ocr": [
+        "0700,Please",
+        "Keep",
+        "57-0"
+      ],
+      "ocrJoined": "0700,Please | Keep | 57-0",
+      "brightness": 103.5,
+      "sharpness": 29.7,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "LED滾動屏"
+      ]
+    },
+    {
+      "id": "hall7_3f_007",
+      "file": "/venues/hall7/keyframes/kf_007.jpg",
+      "timestampSec": 8.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -3.14,
+      "z": 2.07,
+      "yawDeg": 0,
+      "ocr": [
+        "Ces"
+      ],
+      "ocrJoined": "Ces",
+      "brightness": 107.7,
+      "sharpness": 29,
+      "qualityOk": true,
+      "landmarks": [
+        "1號電梯",
+        "LED滾動屏"
+      ]
+    },
+    {
+      "id": "hall7_3f_008",
+      "file": "/venues/hall7/keyframes/kf_008.jpg",
+      "timestampSec": 9.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -2.68,
+      "z": 2.09,
+      "yawDeg": 0,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 118.7,
+      "sharpness": 21.5,
+      "qualityOk": true,
+      "landmarks": [
+        "電梯中央呼梯柱",
+        "公告板"
+      ]
+    },
+    {
+      "id": "hall7_3f_009",
+      "file": "/venues/hall7/keyframes/kf_009.jpg",
+      "timestampSec": 10.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -2.27,
+      "z": 2.09,
+      "yawDeg": 1,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 125.8,
+      "sharpness": 28.7,
+      "qualityOk": true,
+      "landmarks": [
+        "電梯中央呼梯柱",
+        "公告板"
+      ]
+    },
+    {
+      "id": "hall7_3f_010",
+      "file": "/venues/hall7/keyframes/kf_010.jpg",
+      "timestampSec": 11.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.91,
+      "z": 2.08,
+      "yawDeg": 3,
+      "ocr": [
+        "SANOTP"
+      ],
+      "ocrJoined": "SANOTP",
+      "brightness": 144.1,
+      "sharpness": 29.9,
+      "qualityOk": true,
+      "landmarks": [
+        "電梯中央呼梯柱",
+        "公告板"
+      ]
+    },
+    {
+      "id": "hall7_3f_011",
+      "file": "/venues/hall7/keyframes/kf_011.jpg",
+      "timestampSec": 13.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.55,
+      "z": 2.07,
+      "yawDeg": 6,
+      "ocr": [
+        "SANOP"
+      ],
+      "ocrJoined": "SANOP",
+      "brightness": 126.6,
+      "sharpness": 28.9,
+      "qualityOk": true,
+      "landmarks": [
+        "2號電梯",
+        "電梯門指示"
+      ]
+    },
+    {
+      "id": "hall7_3f_012",
+      "file": "/venues/hall7/keyframes/kf_012.jpg",
+      "timestampSec": 14.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.18,
+      "z": 2.05,
+      "yawDeg": 8,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 120.4,
+      "sharpness": 25.8,
+      "qualityOk": true,
+      "landmarks": [
+        "2號電梯",
+        "電梯門指示"
+      ]
+    },
+    {
+      "id": "hall7_3f_013",
+      "file": "/venues/hall7/keyframes/kf_013.jpg",
+      "timestampSec": 15.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.94,
+      "z": 1.77,
+      "yawDeg": 37,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 122.1,
+      "sharpness": 21.8,
+      "qualityOk": true,
+      "landmarks": [
+        "2號電梯",
+        "電梯門指示"
+      ]
+    },
+    {
+      "id": "hall7_3f_014",
+      "file": "/venues/hall7/keyframes/kf_014.jpg",
+      "timestampSec": 16.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.71,
+      "z": 1.46,
+      "yawDeg": 69,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 142.5,
+      "sharpness": 18.5,
+      "qualityOk": true,
+      "landmarks": [
+        "宿舍走廊入口",
+        "活動室大門"
+      ]
+    },
+    {
+      "id": "hall7_3f_015",
+      "file": "/venues/hall7/keyframes/kf_015.jpg",
+      "timestampSec": 18.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.73,
+      "z": 1.34,
+      "yawDeg": 101,
+      "ocr": [
+        "專，"
+      ],
+      "ocrJoined": "專，",
+      "brightness": 134.5,
+      "sharpness": 25.5,
+      "qualityOk": true,
+      "landmarks": [
+        "宿舍走廊入口",
+        "活動室大門"
+      ]
+    },
+    {
+      "id": "hall7_3f_016",
+      "file": "/venues/hall7/keyframes/kf_016.jpg",
+      "timestampSec": 19.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.98,
+      "z": 1.41,
+      "yawDeg": 133,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 127.9,
+      "sharpness": 22.1,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗"
+      ]
+    },
+    {
+      "id": "hall7_3f_017",
+      "file": "/venues/hall7/keyframes/kf_017.jpg",
+      "timestampSec": 20.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.23,
+      "z": 1.48,
+      "yawDeg": 165,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 72.7,
+      "sharpness": 30.9,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗"
+      ]
+    },
+    {
+      "id": "hall7_3f_018",
+      "file": "/venues/hall7/keyframes/kf_018.jpg",
+      "timestampSec": 21.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.81,
+      "z": 1.51,
+      "yawDeg": 179,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 97.8,
+      "sharpness": 30,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗"
+      ]
+    },
+    {
+      "id": "hall7_3f_019",
+      "file": "/venues/hall7/keyframes/kf_019.jpg",
+      "timestampSec": 23.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -2.52,
+      "z": 1.53,
+      "yawDeg": 186,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 102.2,
+      "sharpness": 34,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗",
+        "三分類回收桶"
+      ]
+    },
+    {
+      "id": "hall7_3f_020",
+      "file": "/venues/hall7/keyframes/kf_020.jpg",
+      "timestampSec": 24.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -3.24,
+      "z": 1.54,
+      "yawDeg": 192,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 103.9,
+      "sharpness": 33,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗",
+        "三分類回收桶"
+      ]
+    },
+    {
+      "id": "hall7_3f_021",
+      "file": "/venues/hall7/keyframes/kf_021.jpg",
+      "timestampSec": 25.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -3.17,
+      "z": 1.49,
+      "yawDeg": 180,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 120.3,
+      "sharpness": 28.9,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗",
+        "三分類回收桶"
+      ]
+    },
+    {
+      "id": "hall7_3f_022",
+      "file": "/venues/hall7/keyframes/kf_022.jpg",
+      "timestampSec": 26.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -2.3,
+      "z": 1.38,
+      "yawDeg": 150,
+      "ocr": [
+        "函"
+      ],
+      "ocrJoined": "函",
+      "brightness": 107.9,
+      "sharpness": 32.3,
+      "qualityOk": true,
+      "landmarks": [
+        "大廳落地窗",
+        "三分類回收桶"
+      ]
+    },
+    {
+      "id": "hall7_3f_023",
+      "file": "/venues/hall7/keyframes/kf_023.jpg",
+      "timestampSec": 28.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -1.44,
+      "z": 1.27,
+      "yawDeg": 121,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 84.8,
+      "sharpness": 26.6,
+      "qualityOk": true,
+      "landmarks": [
+        "宿舍走廊入口",
+        "火警鐘"
+      ]
+    },
+    {
+      "id": "hall7_3f_024",
+      "file": "/venues/hall7/keyframes/kf_024.jpg",
+      "timestampSec": 29.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.58,
+      "z": 1.16,
+      "yawDeg": 91,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 150.3,
+      "sharpness": 15.1,
+      "qualityOk": true,
+      "landmarks": [
+        "宿舍走廊入口",
+        "火警鐘"
+      ]
+    },
+    {
+      "id": "hall7_3f_025",
+      "file": "/venues/hall7/keyframes/kf_025.jpg",
+      "timestampSec": 30.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 電梯大堂",
+      "x": -0.09,
+      "z": 0.89,
+      "yawDeg": 60,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 153.7,
+      "sharpness": 25.4,
+      "qualityOk": true,
+      "landmarks": [
+        "宿舍走廊入口",
+        "火警鐘"
+      ]
+    },
+    {
+      "id": "hall7_3f_026",
+      "file": "/venues/hall7/keyframes/kf_026.jpg",
+      "timestampSec": 31.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 活動室玄關",
+      "x": 0.37,
+      "z": 0.61,
+      "yawDeg": 28,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 142.8,
+      "sharpness": 24.2,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室大門",
+        "NOTICE告示"
+      ]
+    },
+    {
+      "id": "hall7_3f_027",
+      "file": "/venues/hall7/keyframes/kf_027.jpg",
+      "timestampSec": 33.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 活動室玄關",
+      "x": 0.78,
+      "z": 0.28,
+      "yawDeg": 0,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 136,
+      "sharpness": 27.3,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室大門",
+        "NOTICE告示"
+      ]
+    },
+    {
+      "id": "hall7_3f_028",
+      "file": "/venues/hall7/keyframes/kf_028.jpg",
+      "timestampSec": 34.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 活動室玄關",
+      "x": 0.79,
+      "z": -0.39,
+      "yawDeg": -2,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 157.5,
+      "sharpness": 29,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室大門",
+        "NOTICE告示"
+      ]
+    },
+    {
+      "id": "hall7_3f_029",
+      "file": "/venues/hall7/keyframes/kf_029.jpg",
+      "timestampSec": 35.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 活動室玄關",
+      "x": 0.8,
+      "z": -1.05,
+      "yawDeg": -4,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 152.8,
+      "sharpness": 32,
+      "qualityOk": true,
+      "landmarks": [
+        "玄關垃圾桶",
+        "側室門",
+        "溫控開關"
+      ]
+    },
+    {
+      "id": "hall7_3f_030",
+      "file": "/venues/hall7/keyframes/kf_030.jpg",
+      "timestampSec": 36.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 活動室玄關",
+      "x": 0.76,
+      "z": -1.63,
+      "yawDeg": -9,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 152.1,
+      "sharpness": 30.7,
+      "qualityOk": true,
+      "landmarks": [
+        "玄關垃圾桶",
+        "側室門",
+        "溫控開關"
+      ]
+    },
+    {
+      "id": "hall7_3f_031",
+      "file": "/venues/hall7/keyframes/kf_031.jpg",
+      "timestampSec": 38.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.71,
+      "z": -2.16,
+      "yawDeg": -15,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 135.2,
+      "sharpness": 32,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室",
+        "白板",
+        "冷氣"
+      ]
+    },
+    {
+      "id": "hall7_3f_032",
+      "file": "/venues/hall7/keyframes/kf_032.jpg",
+      "timestampSec": 39.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.66,
+      "z": -2.7,
+      "yawDeg": -21,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 132.1,
+      "sharpness": 34,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室",
+        "白板",
+        "冷氣"
+      ]
+    },
+    {
+      "id": "hall7_3f_033",
+      "file": "/venues/hall7/keyframes/kf_033.jpg",
+      "timestampSec": 40.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.56,
+      "z": -3.13,
+      "yawDeg": -38,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 137.6,
+      "sharpness": 32.8,
+      "qualityOk": true,
+      "landmarks": [
+        "公共活動室",
+        "白板",
+        "冷氣"
+      ]
+    },
+    {
+      "id": "hall7_3f_034",
+      "file": "/venues/hall7/keyframes/kf_034.jpg",
+      "timestampSec": 41.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 茶水間",
+      "x": 0.46,
+      "z": -3.56,
+      "yawDeg": -56,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 122.6,
+      "sharpness": 35.5,
+      "qualityOk": true,
+      "landmarks": [
+        "茶水間櫥櫃",
+        "1號雪櫃",
+        "雙槽洗菜池"
+      ]
+    },
+    {
+      "id": "hall7_3f_035",
+      "file": "/venues/hall7/keyframes/kf_035.jpg",
+      "timestampSec": 43.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 茶水間",
+      "x": 0.41,
+      "z": -3.83,
+      "yawDeg": -85,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 128.6,
+      "sharpness": 28.9,
+      "qualityOk": true,
+      "landmarks": [
+        "茶水間櫥櫃",
+        "1號雪櫃",
+        "雙槽洗菜池"
+      ]
+    },
+    {
+      "id": "hall7_3f_036",
+      "file": "/venues/hall7/keyframes/kf_036.jpg",
+      "timestampSec": 44.38,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.37,
+      "z": -4.08,
+      "yawDeg": -115,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 142.9,
+      "sharpness": 23.6,
+      "qualityOk": true,
+      "landmarks": [
+        "2號雪櫃",
+        "沙發區",
+        "圓桌"
+      ]
+    },
+    {
+      "id": "hall7_3f_037",
+      "file": "/venues/hall7/keyframes/kf_037.jpg",
+      "timestampSec": 45.63,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.37,
+      "z": -4.11,
+      "yawDeg": -114,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 139.9,
+      "sharpness": 21.7,
+      "qualityOk": true,
+      "landmarks": [
+        "2號雪櫃",
+        "沙發區",
+        "圓桌"
+      ]
+    },
+    {
+      "id": "hall7_3f_038",
+      "file": "/venues/hall7/keyframes/kf_038.jpg",
+      "timestampSec": 46.88,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 公共活動室",
+      "x": 0.4,
+      "z": -3.93,
+      "yawDeg": -83,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 139.5,
+      "sharpness": 25.4,
+      "qualityOk": true,
+      "landmarks": [
+        "2號雪櫃",
+        "沙發區",
+        "圓桌"
+      ]
+    },
+    {
+      "id": "hall7_3f_039",
+      "file": "/venues/hall7/keyframes/kf_039.jpg",
+      "timestampSec": 48.13,
+      "venueId": "hall7",
+      "floor": 3,
+      "zone": "3/F 茶水間",
+      "x": 0.43,
+      "z": -3.75,
+      "yawDeg": -52,
+      "ocr": [],
+      "ocrJoined": "",
+      "brightness": 123.9,
+      "sharpness": 33.3,
+      "qualityOk": true,
+      "landmarks": [
+        "靠窗沙發",
+        "遠端外窗",
+        "微波爐"
+      ]
+    }
+  ]
+}

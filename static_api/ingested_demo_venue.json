@@ -1,0 +1,305 @@
+{
+  "ok": true,
+  "venue": {
+    "id": "job_my38ddwf",
+    "venueName": "銅鑼灣·隱世手沖樓上舖",
+    "destLabel": "銅鑼灣·隱世手沖樓上舖 · 終點",
+    "createdAt": "2026-12-25T16:54:32.084Z",
+    "source": "Hall 7 實拍原片 (即時重建)",
+    "durationSec": 49.3,
+    "reconstructedLengthM": 17.9,
+    "bounds": {
+      "minX": -9.8,
+      "maxX": 9.8,
+      "minZ": -4.25,
+      "maxZ": 4.25
+    },
+    "waypoints": [
+      {
+        "index": 1,
+        "x": -7.8,
+        "z": 2.25,
+        "yawDeg": 0,
+        "file": "/venues/ingested/job_my38ddwf/f_01.jpg",
+        "brightness": 125.9,
+        "sharpness": 29,
+        "qualityOk": true,
+        "deltaYawDeg": 0,
+        "stepDistM": 0,
+        "ocr": [
+          "Life",
+          "CONn",
+          "大鍋",
+          "Plnasig",
+          "照膠",
+          "EALL"
+        ],
+        "tags": [
+          "回收點地標"
+        ],
+        "zone": "1/F 回收點地標段"
+      },
+      {
+        "index": 2,
+        "x": -7.51,
+        "z": 0.98,
+        "yawDeg": 13,
+        "file": "/venues/ingested/job_my38ddwf/f_02.jpg",
+        "brightness": 125.8,
+        "sharpness": 20.2,
+        "qualityOk": true,
+        "deltaYawDeg": 29.3,
+        "stepDistM": 0.76,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #2"
+      },
+      {
+        "index": 3,
+        "x": -6.69,
+        "z": -0.03,
+        "yawDeg": 39,
+        "file": "/venues/ingested/job_my38ddwf/f_03.jpg",
+        "brightness": 106,
+        "sharpness": 31.4,
+        "qualityOk": true,
+        "deltaYawDeg": 29.3,
+        "stepDistM": 0.78,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #3"
+      },
+      {
+        "index": 4,
+        "x": -5.75,
+        "z": -0.93,
+        "yawDeg": 46,
+        "file": "/venues/ingested/job_my38ddwf/f_04.jpg",
+        "brightness": 138,
+        "sharpness": 25.2,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.48,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #4"
+      },
+      {
+        "index": 5,
+        "x": -4.67,
+        "z": -1.65,
+        "yawDeg": 56,
+        "file": "/venues/ingested/job_my38ddwf/f_05.jpg",
+        "brightness": 128.2,
+        "sharpness": 19.9,
+        "qualityOk": true,
+        "deltaYawDeg": 29.3,
+        "stepDistM": 0.73,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #5"
+      },
+      {
+        "index": 6,
+        "x": -3.39,
+        "z": -1.87,
+        "yawDeg": 81,
+        "file": "/venues/ingested/job_my38ddwf/f_06.jpg",
+        "brightness": 127.3,
+        "sharpness": 21.9,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.67,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #6"
+      },
+      {
+        "index": 7,
+        "x": -2.09,
+        "z": -1.78,
+        "yawDeg": 94,
+        "file": "/venues/ingested/job_my38ddwf/f_07.jpg",
+        "brightness": 103,
+        "sharpness": 33.4,
+        "qualityOk": true,
+        "deltaYawDeg": -26.1,
+        "stepDistM": 0.94,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #7"
+      },
+      {
+        "index": 8,
+        "x": -0.79,
+        "z": -1.7,
+        "yawDeg": 94,
+        "file": "/venues/ingested/job_my38ddwf/f_08.jpg",
+        "brightness": 110.5,
+        "sharpness": 33,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.77,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #8"
+      },
+      {
+        "index": 9,
+        "x": 0.47,
+        "z": -1.41,
+        "yawDeg": 103,
+        "file": "/venues/ingested/job_my38ddwf/f_09.jpg",
+        "brightness": 148.7,
+        "sharpness": 25.1,
+        "qualityOk": true,
+        "deltaYawDeg": 18.5,
+        "stepDistM": 1.04,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #9"
+      },
+      {
+        "index": 10,
+        "x": 2.33,
+        "z": -1.28,
+        "yawDeg": 94,
+        "file": "/venues/ingested/job_my38ddwf/f_10.jpg",
+        "brightness": 144.7,
+        "sharpness": 28.9,
+        "qualityOk": true,
+        "deltaYawDeg": -6,
+        "stepDistM": 1.69,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #10"
+      },
+      {
+        "index": 11,
+        "x": 3.63,
+        "z": -1.21,
+        "yawDeg": 93,
+        "file": "/venues/ingested/job_my38ddwf/f_11.jpg",
+        "brightness": 150.1,
+        "sharpness": 30.4,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.53,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #11"
+      },
+      {
+        "index": 12,
+        "x": 4.93,
+        "z": -1.16,
+        "yawDeg": 92,
+        "file": "/venues/ingested/job_my38ddwf/f_12.jpg",
+        "brightness": 135.4,
+        "sharpness": 33.6,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.49,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 通道段 #12"
+      },
+      {
+        "index": 13,
+        "x": 6.14,
+        "z": -1.62,
+        "yawDeg": 69,
+        "file": "/venues/ingested/job_my38ddwf/f_13.jpg",
+        "brightness": 138.7,
+        "sharpness": 24.8,
+        "qualityOk": true,
+        "deltaYawDeg": -29.3,
+        "stepDistM": 0.74,
+        "ocr": [
+          "32"
+        ],
+        "tags": [],
+        "zone": "1/F 通道段 #13"
+      },
+      {
+        "index": 14,
+        "x": 7.8,
+        "z": -2.25,
+        "yawDeg": 69,
+        "file": "/venues/ingested/job_my38ddwf/f_14.jpg",
+        "brightness": 143.3,
+        "sharpness": 29,
+        "qualityOk": true,
+        "deltaYawDeg": 5.5,
+        "stepDistM": 1.61,
+        "ocr": [],
+        "tags": [],
+        "zone": "1/F 目的地終點"
+      }
+    ],
+    "pois": [
+      {
+        "id": "job_my38ddwf_start",
+        "floor": 1,
+        "name": "入口起點 · 銅鑼灣·隱世手沖樓上舖",
+        "shortName": "影片入口起點",
+        "category": "access",
+        "zone": "1/F 回收點地標段",
+        "standPos": [
+          -7.8,
+          2.25
+        ],
+        "lookAt": [
+          -7.8,
+          1.35,
+          1.05
+        ],
+        "markerHeight": 1.95
+      },
+      {
+        "id": "job_my38ddwf_lm_12",
+        "floor": 1,
+        "name": "自動識別地標 · 32 (#13)",
+        "shortName": "32",
+        "category": "lounge",
+        "zone": "1/F 通道段 #13",
+        "standPos": [
+          6.14,
+          -1.62
+        ],
+        "lookAt": [
+          6.14,
+          1.35,
+          -1.62
+        ],
+        "markerHeight": 1.75
+      },
+      {
+        "id": "job_my38ddwf_dest",
+        "floor": 1,
+        "name": "目的地終點 · 銅鑼灣·隱世手沖樓上舖",
+        "shortName": "目的地終點",
+        "category": "pantry",
+        "zone": "1/F 目的地終點",
+        "standPos": [
+          7.8,
+          -2.25
+        ],
+        "lookAt": [
+          7.8,
+          1.35,
+          -3.05
+        ],
+        "markerHeight": 1.95
+      }
+    ],
+    "detectedSigns": [
+      "回收點地標"
+    ],
+    "coupon": {
+      "title": "🎉 銅鑼灣·隱世手沖樓上舖 到店專屬禮遇",
+      "desc": "憑導航抵達全單9折減HK$15",
+      "code": "DDWF-VIP"
+    }
+  }
+}

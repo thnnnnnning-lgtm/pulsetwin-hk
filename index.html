@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080d16" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>PulseTwin HK · 港脈 — 零基建自癒式 3D 空間導航引擎</title>
+    <script type="module" crossorigin src="./assets/index-Cin8YdjN.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-vendor-CduS2XD-.js">
+    <link rel="modulepreload" crossorigin href="./assets/qr-vendor-B4aAsJzk.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BaQtR_l3.css">
+  </head>
+  <body>
+    <!-- Top Unified Prototype Header Bar (46px) -->
+    <header class="app-topbar" id="app-topbar">
+      <div class="topbar-brand">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="brand-name">PulseTwin HK <strong>港脈</strong></span>
+        <span class="brand-ver">Techathon+ 2027 Prototype</span>
+      </div>
+
+      <nav class="app-tabs" role="tablist" aria-label="系統模組切換">
+        <button type="button" role="tab" data-tab="nav" aria-selected="true">🧭 實景 3D 導航</button>
+        <button type="button" role="tab" data-tab="studio" aria-selected="false">🏪 商家工作台</button>
+        <button type="button" role="tab" data-tab="benchmark" aria-selected="false">📊 技術評測白皮書</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="venue-switch" role="group" aria-label="切換示範場地">
+          <button type="button" data-venue="hall7" aria-pressed="true">Hall 7 (實拍)</button>
+          <button type="button" data-venue="mongkok" aria-pressed="false">旺角 6/F 樓上舖</button>
+        </div>
+        <span class="privacy-chip" title="影像僅於記憶體推理後即時銷毀，符合香港 PDPO 私隱條例">🔒 Zero-Retention</span>
+      </div>
+    </header>
+
+    <!-- TAB 1: C-SIDE ZERO-INSTALL 3D/AR NAVIGATOR -->
+    <main class="tab-view active" id="view-nav">
+      <canvas id="scene-canvas" aria-label="1:1 室內 3D 導航視圖"></canvas>
+
+      <!-- Left Floating Route Planner (Desktop) / Native iOS Draggable Bottom Sheet (Mobile) -->
+      <aside class="nav-panel" id="nav-panel" aria-label="室內導航控制面板" data-sheet="peek">
+        <!-- Mobile Drag Handle (Hidden on Desktop) -->
+        <button type="button" class="sheet-handle-btn" id="btn-sheet-handle" aria-label="展開或收起導航抽屜" aria-expanded="false">
+          <span class="sheet-grabber" aria-hidden="true"></span>
+        </button>
+
+        <div class="panel-head">
+          <div class="panel-head-text">
+            <h1 id="venue-title">CityUHK Hall 7 · 實拍重建</h1>
+            <p class="panel-sub" id="venue-sub">3/F &amp; 5/F 同構多層實景 · 零硬件定位</p>
+          </div>
+          <button type="button" class="icon-btn sheet-toggle-mobile" id="btn-sheet-toggle" aria-expanded="false">路線設定 ▴</button>
+          <button type="button" class="icon-btn desktop-only-btn" id="btn-collapse" aria-expanded="true" aria-label="收起面板">▾</button>
+        </div>
+
+        <!-- Mobile-Only Ergonomic Thumb-Zone Primary Action Row (Always Visible in Peek State!) -->
+        <div class="mobile-thumb-bar" id="mobile-thumb-bar">
+          <div class="mobile-cta-row">
+            <button type="button" class="m-cta-vps" id="btn-mobile-vps">
+              <span aria-hidden="true">📷</span>
+              <span>掃 1 秒定位</span>
+            </button>
+            <button type="button" class="m-cta-play" id="btn-mobile-play" aria-pressed="false">
+              <span aria-hidden="true">▶</span>
+              <span id="mobile-play-label">開始 AR 導航</span>
+            </button>
+          </div>
+          <div class="mobile-quick-chips" role="group" aria-label="快速模式切換">
+            <button type="button" class="m-chip" id="m-chip-accessible" aria-pressed="false">♿ 無障礙</button>
+            <button type="button" class="m-chip" id="m-chip-blind" aria-pressed="false">🔊 視障語音</button>
+            <button type="button" class="m-chip m-chip-danger" id="m-chip-hazard" aria-pressed="false">⚠ 自癒改道</button>
+            <button type="button" class="m-chip" id="m-chip-cam" aria-pressed="false">🧭 AR 視角</button>
+          </div>
+        </div>
+
+        <div class="panel-body">
+          <!-- Hero 1-Tap Visual-OCR Localization Button -->
+          <button type="button" class="btn-vps-hero" id="btn-open-vps">
+            <span>📷 掃 1 秒定位我在哪</span>
+            <small>Visual + OCR + 拓撲三模重定位</small>
+          </button>
+
+          <!-- Barrier-Free, Blind Audio & Self-Healing Toggles -->
+          <section class="card-section">
+            <div class="copilot-row">
+              <button type="button" id="btn-accessible" aria-pressed="false" title="避開石級與窄梯，優先斜坡及無障礙電梯">♿ 無障礙模式</button>
+              <button type="button" id="btn-blind" aria-pressed="false" title="啟用時鐘方位與步數語音引導">🔊 視障語音</button>
+              <button type="button" id="btn-hazard-toggle" aria-pressed="false" class="btn-hazard" title="觸發或解除電梯維修自癒改道">⚠ 自癒改道</button>
+            </div>
+            <div class="lang-row" role="group" aria-label="語音與介面語言">
+              <span class="sec-inline">語音</span>
+              <button type="button" data-lang="zh-HK" aria-pressed="true">粵語</button>
+              <button type="button" data-lang="zh-CN" aria-pressed="false">普通話</button>
+              <button type="button" data-lang="en-US" aria-pressed="false">EN</button>
+              <button type="button" id="btn-voice" aria-pressed="false" style="margin-inline-start:auto;">播報關</button>
+            </div>
+          </section>
+
+          <!-- Start / End Selectors -->
+          <section class="card-section">
+            <div class="endpoint-row">
+              <label for="sel-start" class="ep-label ep-start">起</label>
+              <select id="sel-start" aria-label="選擇起點"></select>
+            </div>
+            <div class="endpoint-row">
+              <label for="sel-end" class="ep-label ep-end">終</label>
+              <select id="sel-end" aria-label="選擇終點"></select>
+              <button type="button" class="swap-btn" id="btn-swap" title="互換起終點">⇅</button>
+            </div>
+            <div class="quick-grid" id="quick-routes"></div>
+          </section>
+
+          <!-- Playback & Camera Mode -->
+          <section class="card-section">
+            <div class="play-row">
+              <button type="button" class="btn-primary" id="btn-nav-play" aria-pressed="false">開始導航</button>
+              <button type="button" id="btn-nav-restart">重播</button>
+              <button type="button" data-speed="1.0" id="btn-speed-cycle">1×</button>
+            </div>
+            <div class="seg-row" role="group" aria-label="導航視角">
+              <button type="button" data-navcam="fp" aria-pressed="false">第一人稱 AR</button>
+              <button type="button" data-navcam="chase" aria-pressed="false">第三人稱</button>
+              <button type="button" data-navcam="overview" aria-pressed="true">上帝全局</button>
+            </div>
+            <div class="scrub-row">
+              <input type="range" id="nav-scrubber" min="0" max="1000" value="0" aria-label="導航進度" class="scrubber" />
+              <span class="progress-badge" id="nav-progress-label">0%</span>
+            </div>
+          </section>
+
+          <!-- Turn-by-Turn Steps -->
+          <details class="card-section steps-details" open>
+            <summary class="sec-title summary-row">
+              <span>分步指引</span>
+              <span class="route-meta" id="route-meta">-- m</span>
+            </summary>
+            <ol class="step-list" id="step-list"></ol>
+          </details>
+        </div>
+      </aside>
+
+      <!-- Top-Center Live Turn-by-Turn Banner + Dynamic Self-Healing Notice -->
+      <div class="banner-stack">
+        <section class="turn-banner" id="turn-banner" aria-live="polite">
+          <div class="turn-icon-box" id="turn-icon" aria-hidden="true"></div>
+          <div class="turn-text">
+            <div class="turn-primary" id="turn-primary">準備導航</div>
+            <div class="turn-secondary" id="turn-secondary">點擊「開始導航」或「掃 1 秒定位」</div>
+          </div>
+          <div class="turn-stats">
+            <div class="turn-dist" id="turn-dist">-- m</div>
+            <div class="turn-eta" id="turn-eta">約 -- 秒</div>
+          </div>
+        </section>
+        <div class="reroute-toast" id="reroute-toast" hidden></div>
+        <div class="ar-hud-strip" id="ar-hud-strip" hidden>
+          <span class="ar-dot" aria-hidden="true"></span>
+          <span id="ar-compass-text">AR 空間導引 · 航向 000° N</span>
+          <span class="ar-tag">1:1 視覺錨定</span>
+        </div>
+      </div>
+
+      <!-- Top-Right Compact Floor & Scene Toolbar -->
+      <div role="toolbar" aria-label="樓層與場景工具" class="util-toolbar" id="util-toolbar">
+        <div class="floor-pills" id="floor-pills" role="group" aria-label="切換樓層"></div>
+        <span role="separator" aria-orientation="vertical" class="sep"></span>
+        <button type="button" id="btn-cutaway" aria-pressed="true">剖切</button>
+        <button type="button" id="btn-poi-tags" aria-pressed="false">POI</button>
+        <button type="button" id="btn-free-walk" aria-pressed="false">漫遊</button>
+        <button type="button" id="btn-export" class="btn-accent">GLB</button>
+      </div>
+
+      <!-- Real-World Video Frame Sync PiP (Visible in First-Person AR / Chase on Real-Video Venues) -->
+      <aside class="real-sync-card" id="real-sync-card" hidden aria-label="實拍畫面同步對照">
+        <div class="real-sync-head">
+          <span>🎥 實拍同步對照</span>
+          <span id="real-sync-meta" class="real-sync-badge">±0.2m</span>
+        </div>
+        <img id="real-sync-img" alt="同步實拍影格" />
+        <div id="real-sync-caption" class="real-sync-cap">實拍幀與 3D 空間 1:1 同步</div>
+      </aside>
+
+      <!-- Bottom-Right Interactive 2D Minimap -->
+      <section class="minimap-card" id="minimap-card">
+        <div class="minimap-head">
+          <span class="minimap-zone" id="minimap-zone">當前：3/F 電梯廳</span>
+          <span class="minimap-coords" id="minimap-coords">X -3.8 · Z +1.0</span>
+        </div>
+        <canvas id="minimap-canvas"></canvas>
+        <div class="minimap-hint">點擊小地圖或 3D 地面可即時重算路線</div>
+      </section>
+    </main>
+
+    <!-- TAB 2: B-SIDE MERCHANT STUDIO -->
+    <section class="tab-view scrollable-view" id="view-studio" hidden>
+      <div id="studio-root"></div>
+    </section>
+
+    <!-- TAB 3: TECH BENCHMARK & WHITEPAPER -->
+    <section class="tab-view scrollable-view" id="view-benchmark" hidden>
+      <div id="benchmark-root"></div>
+    </section>
+
+    <!-- MODAL: LIVE VISUAL-OCR-TOPOLOGY LOCALIZATION & SELF-HEALING X-RAY -->
+    <div class="modal-backdrop" id="vps-modal" hidden role="dialog" aria-modal="true" aria-labelledby="vps-modal-title">
+      <div class="modal-card vps-card">
+        <div class="modal-head">
+          <div>
+            <h2 id="vps-modal-title">📷 Visual-OCR-Topology 零硬件 1 秒定位 (實機推理)</h2>
+            <p class="muted-sm">本機 Apple Silicon Neural Engine 即時執行 <code>VNFeaturePrint</code> + 繁中/英文 <code>OCR</code> + 維修告示自癒偵測</p>
+          </div>
+          <button type="button" class="icon-btn" id="btn-close-vps" aria-label="關閉視窗">✕</button>
+        </div>
+
+        <div class="vps-body">
+          <div class="vps-left">
+            <div class="sec-title">方法 1 · 一鍵實測真實採樣圖（含同構樓層與自癒觸發）</div>
+            <div class="demo-query-grid" id="demo-query-grid"></div>
+
+            <div class="sec-title" style="margin-top:10px;">方法 2 · 實機鏡頭掃描 或 上傳任意現場照片</div>
+            <div class="vps-cam-wrap">
+              <div class="vps-cam-actions">
+                <button type="button" class="btn-primary" id="btn-start-cam">🎥 開啟手機/電腦鏡頭</button>
+                <button type="button" id="btn-snap-cam" hidden class="btn-emerald">📸 拍 1 幀立即定位</button>
+                <label class="btn-file">
+                  上傳現場照片
+                  <input type="file" id="vps-file-input" accept="image/*" capture="environment" hidden />
+                </label>
+              </div>
+              <div class="vps-viewfinder" id="vps-viewfinder" hidden>
+                <video id="vps-video" class="vps-video" autoplay playsinline muted></video>
+                <div class="vf-reticle" aria-hidden="true">
+                  <span class="vf-c tl"></span><span class="vf-c tr"></span>
+                  <span class="vf-c bl"></span><span class="vf-c br"></span>
+                  <span class="vf-scanline"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vps-right" id="vps-result-pane">
+            <div class="vps-placeholder">
+              <strong>等待查詢影像...</strong>
+              <p class="muted-sm">點擊左側任意測試樣本（強烈推薦先試「5/F 同構干擾測試」與「⚠ 1 號升降機暫停維修」），觀察真實毫秒級推理解析與地圖自癒！</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: ARRIVAL MERCHANT COUPON -->
+    <div class="modal-backdrop" id="coupon-modal" hidden role="dialog" aria-modal="true" aria-labelledby="coupon-title">
+      <div class="modal-card coupon-card">
+        <div class="coupon-badge">ARRIVAL VERIFIED · 視覺定位到店</div>
+        <h2 id="coupon-title">🎉 已抵達目的地！</h2>
+        <p id="coupon-desc" class="muted-sm"></p>
+        <div class="coupon-code" id="coupon-code">CLOUDBREW-90</div>
+        <div class="coupon-actions">
+          <button type="button" class="btn-primary" id="btn-claim-coupon">領取到店禮遇並關閉</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Native iOS-Style Mobile Bottom Tab Bar (Hidden on Desktop > 820px) -->
+    <nav class="mobile-bottom-tabs" role="tablist" aria-label="行動端主導覽">
+      <button type="button" role="tab" data-tab="nav" aria-selected="true">
+        <span class="mtab-ic" aria-hidden="true">🧭</span>
+        <span class="mtab-lb">實景導航</span>
+      </button>
+      <button type="button" role="tab" data-tab="studio" aria-selected="false">
+        <span class="mtab-ic" aria-hidden="true">🏪</span>
+        <span class="mtab-lb">商家建圖</span>
+      </button>
+      <button type="button" role="tab" data-tab="benchmark" aria-selected="false">
+        <span class="mtab-ic" aria-hidden="true">📊</span>
+        <span class="mtab-lb">評測白皮書</span>
+      </button>
+    </nav>
+
+    <p role="status" aria-live="polite" class="sr-status" id="live-status"></p>
+
+  </body>
+</html>
